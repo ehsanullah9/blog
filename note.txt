@@ -1,0 +1,15 @@
+next use file system base router where every folder is a route
+
+every folder represent a url
+
+to create a nested route use the foldes nested to each other
+
+in app folder page.js  --> is the / route url
+
+app
+    dashboard
+            page.js --> is the /dashboard url
+
+page.js is use to represent a unique UI 
+layout.js is use to share a UI templet accross multiple routes like Footer.js headers.js 
+
